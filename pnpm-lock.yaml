@@ -4,13 +4,18 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  next@16.3.4:
+    hash: 91b47350c347d54a5ce3f6177bba227648797ec0c463edaf5a6c5f8c33ae1c0a
+    path: patches/next@16.3.4.patch
+
 importers:
 
   .:
     dependencies:
       next:
         specifier: 16.3.4
-        version: 16.3.4(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        version: 16.3.4(patch_hash=91b47350c347d54a5ce3f6177bba227648797ec0c463edaf5a6c5f8c33ae1c0a)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react:
         specifier: 19.2.8
         version: 19.2.8
@@ -472,7 +477,7 @@ snapshots:
 
   nanoid@3.3.18: {}
 
-  next@16.3.4(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
+  next@16.3.4(patch_hash=91b47350c347d54a5ce3f6177bba227648797ec0c463edaf5a6c5f8c33ae1c0a)(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
     dependencies:
       '@next/env': 16.3.4
       '@swc/helpers': 0.5.23
